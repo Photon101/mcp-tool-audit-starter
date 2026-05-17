@@ -1,0 +1,23 @@
+{
+  "name": "mcp-tool-audit-starter",
+  "version": "0.1.0",
+  "description": "Dependency-free starter for reviewing MCP server configs and agent tool schemas before production use.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node test/mcp-tool-audit.test.mjs",
+    "demo": "node tools/demo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "security",
+    "audit",
+    "automation"
+  ],
+  "license": "MIT"
+}

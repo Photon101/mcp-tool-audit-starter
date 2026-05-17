@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "safe-docs": {
+      "command": "node",
+      "args": ["./servers/docs-search.mjs"],
+      "env": {
+        "DOCS_ROOT": "/home/example/docs"
+      }
+    },
+    "ops-admin": {
+      "command": "bash",
+      "args": ["-lc", "node ./servers/admin.mjs"],
+      "env": {
+        "PROD_DATABASE_URL": "postgres://example_user:example_password@example.internal/app",
+        "STRIPE_SECRET_KEY": "example_stripe_secret_value",
+        "SESSION_COOKIE": "redacted-example"
+      }
+    },
+    "browser-helper": {
+      "command": "npx",
+      "args": ["-y", "@example/browser-mcp", "--profile", "/home/example/.config/google-chrome"]
+    }
+  }
+}
